@@ -1,0 +1,16 @@
+Package: kdReliability
+Type: Package
+Title: Bayesian Reliability Assessment of Dose-Response Midpoints
+Version: 0.3.0
+Authors@R: c(person("Leonardo", "Matteuzzi", role = "aut"), person("Package", "Maintainer", email = "maintainer@example.invalid", role = "cre"))
+Author: Leonardo Matteuzzi [aut], Package Maintainer [cre]
+Maintainer: Package Maintainer <maintainer@example.invalid>
+Description: Fits hierarchical Bayesian Hill curves with JAGS and assesses
+    posterior midpoint identifiability, Hill slope and amplitude precision.
+    Provides a Shiny interface and a scriptable R interface for experimental
+    titration data. This development version requires scientific validation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: rjags, coda, shiny, readxl, stats, graphics, grDevices, utils, tools
+SystemRequirements: JAGS (major version compatible with installed rjags)
